@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Oak — Hand-Poured Candles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">Ember <span>&amp;</span> Oak</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Hand-poured in small batches</p>
+    <h1 class="hero-heading">Light a room<br> the way a forest holds a story.</h1>
+    <p class="hero-desc">Slow-burning soy candles scented with wood smoke, fig leaf, and quiet mornings. Each one poured, wicked, and cured by hand — nothing rushed.</p>
+    <a href="#products" class="btn btn-primary">Shop Now</a>
+  </div>
+  <div class="hero-glow" aria-hidden="true"></div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="products" id="products">
+  <div class="section-head">
+    <h2>The Collection</h2>
+    <p>Three scents, one ritual.</p>
+  </div>
+
+  <div class="product-grid">
+
+    <article class="card">
+      <div class="card-badge">01</div>
+      <div class="card-img">
+        <img src="Candle Image 1.webp" alt="Amber wood candle in a dark glass jar">
+      </div>
+      <div class="card-body">
+        <h3 class="card-name">Wood Smoke &amp; Amber</h3>
+        <p class="card-desc">Charred cedar, dark amber, a whisper of clove.</p>
+        <div class="card-footer">
+          <span class="price">$32.00</span>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-badge">02</div>
+      <div class="card-img">
+        <img src="Candle Image 2.webp" alt="Fig leaf candle beside dried botanicals">
+      </div>
+      <div class="card-body">
+        <h3 class="card-name">Fig Leaf &amp; Moss</h3>
+        <p class="card-desc">Green fig, damp moss, a trace of vetiver.</p>
+        <div class="card-footer">
+          <span class="price">$58.00</span>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-badge">03</div>
+      <div class="card-img">
+        <img src="Candle Image 3.webp" alt="Quiet morning candle with soft linen texture">
+      </div>
+      <div class="card-body">
+        <h3 class="card-name">Quiet Morning</h3>
+        <p class="card-desc">Steeped tea, warm linen, a hint of honey.</p>
+        <div class="card-footer">
+          <span class="price">$142.00</span>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features" id="features">
+  <div class="feature">
+    <div class="feature-icon">🕯️</div>
+    <h3>Hand-Poured</h3>
+    <p>Every jar is filled by hand in small batches of forty or fewer.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">🌿</div>
+    <h3>Clean-Burning Soy</h3>
+    <p>100% soy wax, cotton wicks, and skin-safe fragrance oils only.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">⏳</div>
+    <h3>60+ Hour Burn</h3>
+    <p>Slow, even burns that last well beyond the average candle.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">♻️</div>
+    <h3>Reusable Jars</h3>
+    <p>Wash it out and it becomes a keepsake — not a candle graveyard.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="logo footer-logo">Ember <span>&amp;</span> Oak</p>
+      <p class="footer-tagline">Candles for slow evenings and long books.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Along</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Pinterest" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.05-.8-.1-2 .02-2.9l1.3-5.5s-.33-.66-.33-1.6c0-1.5.87-2.6 1.95-2.6.92 0 1.36.68 1.36 1.5 0 .92-.58 2.3-.89 3.6-.25 1.06.53 1.93 1.58 1.93 1.9 0 3.18-2.44 3.18-5.32 0-2.2-1.48-3.84-4.18-3.84-3.05 0-4.95 2.27-4.95 4.8 0 .87.26 1.48.66 1.96.19.22.21.31.14.57l-.23.87c-.07.28-.3.38-.55.28-1.53-.62-2.24-2.29-2.24-4.16 0-3.1 2.61-6.81 7.79-6.81 4.16 0 6.9 3.01 6.9 6.24 0 4.27-2.36 7.46-5.84 7.46-1.17 0-2.27-.64-2.64-1.36l-.72 2.85c-.22.87-.66 1.75-1.06 2.44A10 10 0 1 0 12 2z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 8.5h2V5.6c-.35-.05-1.54-.15-2.93-.15-2.9 0-4.87 1.77-4.87 5.02v2.63H5.5v3.3h3.2V22h3.4v-6.6h3.16l.5-3.3h-3.66V10.9c0-1 .27-1.6 1.4-1.6z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ember &amp; Oak. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
